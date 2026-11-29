@@ -38,6 +38,13 @@
 			<scope>runtime</scope>
 		</dependency>
 
+		<!-- Swagger / OpenAPI Documentation (Interactive UI at /swagger-ui.html) -->
+		<dependency>
+			<groupId>org.springdoc</groupId>
+			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+			<version>2.7.0</version>
+		</dependency>
+
 		<!-- Developer Tools: Auto-restart on file changes during development -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
